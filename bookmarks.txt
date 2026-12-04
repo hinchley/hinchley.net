@@ -368,6 +368,11 @@ https://filippo.io/linux-syscall-table
 Reference
 2026-09-19
 
+PDFs
+https://tpn.github.io/pdfs/
+Reference
+2026-12-05
+
 Wikipedia
 https://www.wikipedia.org
 Reference
