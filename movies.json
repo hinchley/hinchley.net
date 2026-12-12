@@ -1,5 +1,19 @@
 [
   {
+    "name": "Blue Velvet",
+    "released": "1986",
+    "url": "https://en.wikipedia.org/wiki/Blue_Velvet_(film)",
+    "date": "2026-12-11",
+    "id": "movie-2026-12-11-1"
+  },
+  {
+    "name": "DJ Ahmet",
+    "released": "2026",
+    "url": "https://en.wikipedia.org/wiki/DJ_Ahmet",
+    "date": "2026-12-10",
+    "id": "movie-2026-12-10-1"
+  },
+  {
     "name": "Across the Plateau",
     "released": "2007",
     "url": "https://www.roninfilms.com.au/video/873/0/769.html",
