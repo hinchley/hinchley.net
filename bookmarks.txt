@@ -223,6 +223,11 @@ https://asteriskmag.com
 Magazines
 2026-12-23
 
+Paged Out!
+https://pagedout.institute
+Magazines
+2026-12-24
+
 Ambiphone
 https://ambiph.one
 Media
@@ -595,27 +600,27 @@ Tools
 
 Camel Camel Camel
 https://camelcamelcamel.com
-Tracker
+Trackers
 2026-12-23
 
 Flight Radar
 https://www.flightradar24.com
-Tracker
+Trackers
 2026-12-23
 
 RAM Radar
 https://ramradar.app
-Tracker
+Trackers
 2026-12-23
 
 Satellite Tracker
 https://azmth.space
-Tracker
+Trackers
 2026-12-23
 
 Vessel Finder
 https://www.vesselfinder.com
-Tracker
+Trackers
 2026-12-24
 
 Bolly

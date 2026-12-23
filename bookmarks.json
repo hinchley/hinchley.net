@@ -1,10 +1,17 @@
 [
   {
-    "name": "Vessel Finder",
-    "url": "https://www.vesselfinder.com",
-    "category": "Tracker",
+    "name": "Paged Out!",
+    "url": "https://pagedout.institute",
+    "category": "Magazines",
     "date": "2026-12-24",
     "id": "bookmark-2026-12-24-1"
+  },
+  {
+    "name": "Vessel Finder",
+    "url": "https://www.vesselfinder.com",
+    "category": "Trackers",
+    "date": "2026-12-24",
+    "id": "bookmark-2026-12-24-2"
   },
   {
     "name": "WeLib",
@@ -58,28 +65,28 @@
   {
     "name": "Camel Camel Camel",
     "url": "https://camelcamelcamel.com",
-    "category": "Tracker",
+    "category": "Trackers",
     "date": "2026-12-23",
     "id": "bookmark-2026-12-23-8"
   },
   {
     "name": "Flight Radar",
     "url": "https://www.flightradar24.com",
-    "category": "Tracker",
+    "category": "Trackers",
     "date": "2026-12-23",
     "id": "bookmark-2026-12-23-9"
   },
   {
     "name": "RAM Radar",
     "url": "https://ramradar.app",
-    "category": "Tracker",
+    "category": "Trackers",
     "date": "2026-12-23",
     "id": "bookmark-2026-12-23-10"
   },
   {
     "name": "Satellite Tracker",
     "url": "https://azmth.space",
-    "category": "Tracker",
+    "category": "Trackers",
     "date": "2026-12-23",
     "id": "bookmark-2026-12-23-11"
   },
