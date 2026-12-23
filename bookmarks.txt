@@ -143,6 +143,11 @@ https://www.torrentdownloads.pro
 Downloads
 2026-01-01
 
+WeLib
+https://welib.gl
+Downloads
+2026-12-23
+
 Bubbles
 https://bubbles.town
 Forums
@@ -212,6 +217,11 @@ Software Construction (MIT)
 https://web.mit.edu/6.031
 Learning
 2026-01-01
+
+Asterisk Magazine
+https://asteriskmag.com
+Magazines
+2026-12-23
 
 Ambiphone
 https://ambiph.one
@@ -308,6 +318,11 @@ https://www.abc.net.au
 News
 2026-01-01
 
+Inside Story
+https://insidestory.org.au
+News
+2026-12-23
+
 News as Facts
 https://newsasfacts.com
 News
@@ -353,10 +368,20 @@ https://devdocs.io/c/
 Reference
 2026-01-01
 
+Camel Camel Camel
+https://camelcamelcamel.com
+Reference
+2026-12-23
+
 Google Maps
 https://www.google.com/maps
 Reference
 2026-01-01
+
+Flight Radar
+https://www.flightradar24.com
+Reference
+2026-12-23
 
 Linux man Pages
 https://www.mankier.com
@@ -372,6 +397,16 @@ PDFs
 https://tpn.github.io/pdfs/
 Reference
 2026-12-05
+
+RAM Radar
+https://ramradar.app
+Reference
+2026-12-23
+
+Satellite Tracker
+https://azmth.space
+Reference
+2026-12-23
 
 Wikipedia
 https://www.wikipedia.org
@@ -483,6 +518,11 @@ https://www.ansi101.com
 Tools
 2026-01-01
 
+Archive Today
+https://archive.li
+Tools
+2026-12-23
+
 ASCII Flow
 https://asciiflow.com
 Tools
@@ -517,6 +557,11 @@ EPUB to AZW
 https://convertio.co/epub-azw3/
 Tools
 2026-01-01
+
+Etymonline
+https://www.etymonline.com
+Tools
+2026-12-23
 
 Hemingway
 https://hemingwayapp.com

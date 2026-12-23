@@ -1,5 +1,68 @@
 [
   {
+    "name": "WeLib",
+    "url": "https://welib.gl",
+    "category": "Downloads",
+    "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-1"
+  },
+  {
+    "name": "Asterisk Magazine",
+    "url": "https://asteriskmag.com",
+    "category": "Magazines",
+    "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-2"
+  },
+  {
+    "name": "Inside Story",
+    "url": "https://insidestory.org.au",
+    "category": "News",
+    "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-3"
+  },
+  {
+    "name": "Camel Camel Camel",
+    "url": "https://camelcamelcamel.com",
+    "category": "Reference",
+    "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-4"
+  },
+  {
+    "name": "Flight Radar",
+    "url": "https://www.flightradar24.com",
+    "category": "Reference",
+    "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-5"
+  },
+  {
+    "name": "RAM Radar",
+    "url": "https://ramradar.app",
+    "category": "Reference",
+    "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-6"
+  },
+  {
+    "name": "Satellite Tracker",
+    "url": "https://azmth.space",
+    "category": "Reference",
+    "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-7"
+  },
+  {
+    "name": "Archive Today",
+    "url": "https://archive.li",
+    "category": "Tools",
+    "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-8"
+  },
+  {
+    "name": "Etymonline",
+    "url": "https://www.etymonline.com",
+    "category": "Tools",
+    "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-9"
+  },
+  {
     "name": "PDFs",
     "url": "https://tpn.github.io/pdfs/",
     "category": "Reference",
