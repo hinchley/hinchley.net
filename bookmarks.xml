@@ -3,8 +3,18 @@
   <id>tag:hinchley.net,2026:bookmarks</id>
   <link rel="alternate" type="text/html" href="https://hinchley.net/bookmarks.html" />
   <link rel="self" type="application/atom+xml" href="https://hinchley.net/bookmarks.xml" />
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
   <author><name>Pete Hinchley</name></author>
+  <entry>
+    <title>Vessel Finder - Tracker</title>
+    <link rel="alternate" type="text/html" href="https://hinchley.net/bookmarks.html#bookmark-2026-12-24-1" />
+    <id>tag:hinchley.net,2026:bookmark-2026-12-24-1</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <content type="html">
+      <![CDATA[<a href="https://www.vesselfinder.com">Vessel Finder</a> - Tracker.]]>
+    </content>
+  </entry>
   <entry>
     <title>WeLib - Downloads</title>
     <link rel="alternate" type="text/html" href="https://hinchley.net/bookmarks.html#bookmark-2026-12-23-1" />
@@ -56,29 +66,9 @@
     </content>
   </entry>
   <entry>
-    <title>RAM Radar - Reference</title>
+    <title>Archive Today - Tools</title>
     <link rel="alternate" type="text/html" href="https://hinchley.net/bookmarks.html#bookmark-2026-12-23-6" />
     <id>tag:hinchley.net,2026:bookmark-2026-12-23-6</id>
-    <published>2026-12-23T00:00:00Z</published>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <content type="html">
-      <![CDATA[<a href="https://ramradar.app">RAM Radar</a> - Reference.]]>
-    </content>
-  </entry>
-  <entry>
-    <title>Satellite Tracker - Reference</title>
-    <link rel="alternate" type="text/html" href="https://hinchley.net/bookmarks.html#bookmark-2026-12-23-7" />
-    <id>tag:hinchley.net,2026:bookmark-2026-12-23-7</id>
-    <published>2026-12-23T00:00:00Z</published>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <content type="html">
-      <![CDATA[<a href="https://azmth.space">Satellite Tracker</a> - Reference.]]>
-    </content>
-  </entry>
-  <entry>
-    <title>Archive Today - Tools</title>
-    <link rel="alternate" type="text/html" href="https://hinchley.net/bookmarks.html#bookmark-2026-12-23-8" />
-    <id>tag:hinchley.net,2026:bookmark-2026-12-23-8</id>
     <published>2026-12-23T00:00:00Z</published>
     <updated>2026-12-23T00:00:00Z</updated>
     <content type="html">
@@ -87,12 +77,52 @@
   </entry>
   <entry>
     <title>Etymonline - Tools</title>
+    <link rel="alternate" type="text/html" href="https://hinchley.net/bookmarks.html#bookmark-2026-12-23-7" />
+    <id>tag:hinchley.net,2026:bookmark-2026-12-23-7</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <content type="html">
+      <![CDATA[<a href="https://www.etymonline.com">Etymonline</a> - Tools.]]>
+    </content>
+  </entry>
+  <entry>
+    <title>Camel Camel Camel - Tracker</title>
+    <link rel="alternate" type="text/html" href="https://hinchley.net/bookmarks.html#bookmark-2026-12-23-8" />
+    <id>tag:hinchley.net,2026:bookmark-2026-12-23-8</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <content type="html">
+      <![CDATA[<a href="https://camelcamelcamel.com">Camel Camel Camel</a> - Tracker.]]>
+    </content>
+  </entry>
+  <entry>
+    <title>Flight Radar - Tracker</title>
     <link rel="alternate" type="text/html" href="https://hinchley.net/bookmarks.html#bookmark-2026-12-23-9" />
     <id>tag:hinchley.net,2026:bookmark-2026-12-23-9</id>
     <published>2026-12-23T00:00:00Z</published>
     <updated>2026-12-23T00:00:00Z</updated>
     <content type="html">
-      <![CDATA[<a href="https://www.etymonline.com">Etymonline</a> - Tools.]]>
+      <![CDATA[<a href="https://www.flightradar24.com">Flight Radar</a> - Tracker.]]>
+    </content>
+  </entry>
+  <entry>
+    <title>RAM Radar - Tracker</title>
+    <link rel="alternate" type="text/html" href="https://hinchley.net/bookmarks.html#bookmark-2026-12-23-10" />
+    <id>tag:hinchley.net,2026:bookmark-2026-12-23-10</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <content type="html">
+      <![CDATA[<a href="https://ramradar.app">RAM Radar</a> - Tracker.]]>
+    </content>
+  </entry>
+  <entry>
+    <title>Satellite Tracker - Tracker</title>
+    <link rel="alternate" type="text/html" href="https://hinchley.net/bookmarks.html#bookmark-2026-12-23-11" />
+    <id>tag:hinchley.net,2026:bookmark-2026-12-23-11</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <content type="html">
+      <![CDATA[<a href="https://azmth.space">Satellite Tracker</a> - Tracker.]]>
     </content>
   </entry>
   <entry>

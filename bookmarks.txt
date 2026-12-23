@@ -398,16 +398,6 @@ https://tpn.github.io/pdfs/
 Reference
 2026-12-05
 
-RAM Radar
-https://ramradar.app
-Reference
-2026-12-23
-
-Satellite Tracker
-https://azmth.space
-Reference
-2026-12-23
-
 Wikipedia
 https://www.wikipedia.org
 Reference
@@ -602,6 +592,31 @@ Typing
 https://typ.ing
 Tools
 2026-08-24
+
+Camel Camel Camel
+https://camelcamelcamel.com
+Tracker
+2026-12-23
+
+Flight Radar
+https://www.flightradar24.com
+Tracker
+2026-12-23
+
+RAM Radar
+https://ramradar.app
+Tracker
+2026-12-23
+
+Satellite Tracker
+https://azmth.space
+Tracker
+2026-12-23
+
+Vessel Finder
+https://www.vesselfinder.com
+Tracker
+2026-12-24
 
 Bolly
 https://brolly.sh/forecast/rug3AbnB

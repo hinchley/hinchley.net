@@ -1,5 +1,12 @@
 [
   {
+    "name": "Vessel Finder",
+    "url": "https://www.vesselfinder.com",
+    "category": "Tracker",
+    "date": "2026-12-24",
+    "id": "bookmark-2026-12-24-1"
+  },
+  {
     "name": "WeLib",
     "url": "https://welib.gl",
     "category": "Downloads",
@@ -35,32 +42,46 @@
     "id": "bookmark-2026-12-23-5"
   },
   {
-    "name": "RAM Radar",
-    "url": "https://ramradar.app",
-    "category": "Reference",
-    "date": "2026-12-23",
-    "id": "bookmark-2026-12-23-6"
-  },
-  {
-    "name": "Satellite Tracker",
-    "url": "https://azmth.space",
-    "category": "Reference",
-    "date": "2026-12-23",
-    "id": "bookmark-2026-12-23-7"
-  },
-  {
     "name": "Archive Today",
     "url": "https://archive.li",
     "category": "Tools",
     "date": "2026-12-23",
-    "id": "bookmark-2026-12-23-8"
+    "id": "bookmark-2026-12-23-6"
   },
   {
     "name": "Etymonline",
     "url": "https://www.etymonline.com",
     "category": "Tools",
     "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-7"
+  },
+  {
+    "name": "Camel Camel Camel",
+    "url": "https://camelcamelcamel.com",
+    "category": "Tracker",
+    "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-8"
+  },
+  {
+    "name": "Flight Radar",
+    "url": "https://www.flightradar24.com",
+    "category": "Tracker",
+    "date": "2026-12-23",
     "id": "bookmark-2026-12-23-9"
+  },
+  {
+    "name": "RAM Radar",
+    "url": "https://ramradar.app",
+    "category": "Tracker",
+    "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-10"
+  },
+  {
+    "name": "Satellite Tracker",
+    "url": "https://azmth.space",
+    "category": "Tracker",
+    "date": "2026-12-23",
+    "id": "bookmark-2026-12-23-11"
   },
   {
     "name": "PDFs",
