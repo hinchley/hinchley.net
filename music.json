@@ -1,5 +1,26 @@
 [
   {
+    "name": "Japan",
+    "artist": "Fontaines D.C.",
+    "url": "https://youtu.be/GPNbnromGgk",
+    "date": "2026-12-26",
+    "id": "music-2026-12-26-1"
+  },
+  {
+    "name": "Dancing with Shadows",
+    "artist": "Causeway",
+    "url": "https://youtu.be/egOtqP1djPo",
+    "date": "2026-12-24",
+    "id": "music-2026-12-24-1"
+  },
+  {
+    "name": "Sophia",
+    "artist": "Butterfly Explosion",
+    "url": "https://youtu.be/qecdNvopoEo",
+    "date": "2026-12-21",
+    "id": "music-2026-12-21-1"
+  },
+  {
     "name": "All I Need",
     "artist": "Sun Shines Cold",
     "url": "https://youtu.be/F1gIylX_2eo",
